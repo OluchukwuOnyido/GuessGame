@@ -12,7 +12,7 @@ public class GuessGame {
 
             if (guess.equals("Emma")) {
                 System.out.println("Congratulations!");
-                
+                System.out.println("You found the correct name!");
 
                 break;
             }
